@@ -4,7 +4,7 @@ A real-time 3D wireframe demo for the **NTSC** Nintendo Entertainment System. Ve
 
 It is built to run on an American/Japanese **60 Hz** NES.<br>
 
-<img src="screenshot.jpg" alt="NES 3D wireframe geometric shape" width="70%">
+<img src="demo-screenshot.jpg" alt="NES 3D wireframe geometric shape" width="70%">
 
 ## Why NTSC is the hard part
 
