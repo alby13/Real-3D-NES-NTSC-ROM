@@ -2,7 +2,9 @@
 
 A real-time 3D wireframe demo for the **NTSC** Nintendo Entertainment System. Vertices live in (X, Y, Z). The 6502 rotates them with standard matrices, projects them through a perspective divide, drops hidden edges, and rasterizes the rest into CHR-RAM. There are no pre-rendered frames, no scaled sprites standing in for meshes, and no fake camera.
 
-It is built to run on an American/Japanese **60 Hz** NES.
+It is built to run on an American/Japanese **60 Hz** NES.<br>
+
+<img src="screenshot.jpg" alt="NES 3D wireframe geometric shape" width="70%">
 
 ## Why NTSC is the hard part
 
